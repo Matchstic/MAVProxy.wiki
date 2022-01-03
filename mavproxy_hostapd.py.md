@@ -1,5 +1,7 @@
 This module is designed to scan for connected clients on a WiFi network broadcast by the current host. It will then setup (or destroy, as needed) internal connections in MAVProxy to forward MAVLink packets to all connected clients.
 
+This is especially useful when using a Raspberry Pi as a companion computer, to subsequently forward MAVLink packets to a ground station.
+
 It relies on the following scripts in `bin/` to be on the current `$PATH`:
 
 - `connected_devices`
