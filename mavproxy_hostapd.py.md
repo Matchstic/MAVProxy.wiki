@@ -7,6 +7,16 @@ It relies on the following scripts in `bin/` to be on the current `$PATH`:
 - `connected_devices`
 - `ip_addresses`
 
+## Setup
+
+This module is not loaded automatically. You should pass it as an argument to `mavproxy.py` like this:
+
+```
+/usr/local/bin/mavproxy.py --master=/dev/ttyACM0 --baudrate 115200  --daemon --load-module hostapd
+```
+
+## Wireless hotspot
+
 The underlying system should have `hostapd` and friends setup to provide a WiFi access point (on the `wlan0` interface for this example), as well as DHCP for assigning IP addresses. It does not need to provide connection to the wider Internet.
 
 It is assumed that you have a setup similar to this:
