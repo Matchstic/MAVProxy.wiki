@@ -1,6 +1,6 @@
 Getting MAVProxy to run as a system service is straightforwards.
 
-You need to create a service definition in `/lib/systemd/system/`, perhaps named as `mavproxy.service`:
+You need to create a service definition in `/lib/systemd/system/`:
 
 ```
 sudo nano /lib/systemd/system/mavproxy.service
