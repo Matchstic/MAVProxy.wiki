@@ -5,6 +5,8 @@ It relies on the following scripts in `bin/` to be on the current `$PATH`:
 - `connected_devices`
 - `ip_addresses`
 
+The underlying system should have `hostapd` and friends setup to provide a WiFi access point (on the `wlan0` for this case), as well as DHCP for assigning IP addresses. It does not need to provide connection to the wider Internet.
+
 It is assumed that you have a setup similar to this:
 
 **hostapd**
