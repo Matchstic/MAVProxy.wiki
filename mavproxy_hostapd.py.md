@@ -29,6 +29,13 @@ ctrl_interface=/var/run/hostapd
 ctrl_interface_group=0
 ```
 
+Make sure to run:
+
+```
+sudo systemctl unmask hostapd
+sudo systemctl enable hostapd
+```
+
 **Wireless Power Management**
 
 `/etc/rc.local` containing:
