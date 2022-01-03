@@ -23,6 +23,12 @@ The underlying system should have `hostapd` and friends setup to provide a WiFi 
 
 It is assumed that you have a setup similar to this:
 
+**Packages**
+
+```
+sudo apt install hostapd dnsmasq netfilter-persistent iptables-persistent
+```
+
 **hostapd**
 
 `/etc/hostapd/hostapd.conf` containing the following:
