@@ -27,3 +27,10 @@ WantedBy=multi-user.target
 ```
 
 Make sure to update `--master` to point at the connected MAVLink controller, and to correctly set `Environment` + `WorkingDirectory` for your username.
+
+Then, you can enable and start the service:
+
+```
+sudo systemctl enable mavproxy.service
+sudo systemctl start mavproxy.service
+```
